@@ -1,0 +1,11 @@
+node_modules
+dist
+dataset
+logs
+data
+.env
+.wrangler
+.cache
+*.sqlite
+*.db
+*.zip
